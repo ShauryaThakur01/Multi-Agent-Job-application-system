@@ -1,5 +1,5 @@
 # Deployed streamlit app:-
-https://multi-agent-job-application-system-dkpc8yagfkkz9usjxyadzm.streamlit.app/
+https://multi-agent-job-application-system-te9hreyytfh3jq3t9mwhxf.streamlit.app/
 
 (!Note:- In order to view code, please check the .pdf file since github is unable to load the .ipynb file)
 # Job Application Multi-Agent System
